@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>selectors</title>
+    <style>
+        h1 {
+            color: blueviolet;
+        }
+        h1 + p {
+            color:red;
+        }
+
+        h1 ~ p{
+            color: green;
+        }
+
+        #p1,
+        #p3 {
+            color: orange;
+        }
+        #p5 {
+            color: red;
+        }
+
+    </style>
+</head>
+<body>
+    <h1>This is paragraph</h1>
+    <p id="p1">para1</p>
+    <p>para2</p>
+    <p id="p3">para3</p>
+    <p>para4</p>
+    <p id="p5">para5</p>
+    
+</body>
+</html>
